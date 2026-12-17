@@ -11,3 +11,4 @@
 web/public
 **/*.log
 **/.DS_Store
+!web/public/city
