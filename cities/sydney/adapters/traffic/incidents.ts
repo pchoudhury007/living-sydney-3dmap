@@ -5,7 +5,7 @@ const URL = 'https://api.transport.nsw.gov.au/v1/live/hazards/incident/open';
 
 export default defineAdapter({
   id: 'traffic-nsw',
-  intervalMs: 10_000,
+  intervalMs: 120_000,
   staleAfterMs: 15 * 60e3,
   async poll(ctx) {
     const apiKey = process.env.TFNSW_API_KEY;
