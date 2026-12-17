@@ -1,0 +1,166 @@
+{
+  "v": 1,
+  "id": "sydney",
+  "name": "Sydney",
+  "title": "Living Sydney",
+  "region": "Sydney",
+  "description": "A miniature Sydney that runs on the real city's data.",
+  "tz": "Australia/Sydney",
+  "center": {
+    "lat": -33.8688,
+    "lon": 151.2093
+  },
+  "bounds": {
+    "south": -34.0936,
+    "west": 150.9388,
+    "north": -33.644,
+    "east": 151.4798
+  },
+  "air": {
+    "lat": -33.95,
+    "lon": 151.18,
+    "nm": 40
+  },
+  "airport": {
+    "icao": "YSSY",
+    "iata": "SYD",
+    "name": "Sydney Kingsford Smith",
+    "lat": -33.9461,
+    "lon": 151.177,
+    "groundM": 6,
+    "geoidM": 22,
+    "runways": [
+      [
+        "07",
+        -33.943747,
+        151.163596,
+        "25",
+        -33.9375,
+        151.190002
+      ],
+      [
+        "16L",
+        -33.949601,
+        151.188322,
+        "34R",
+        -33.9711,
+        151.194
+      ],
+      [
+        "16R",
+        -33.929343,
+        151.17159,
+        "34L",
+        -33.964267,
+        151.180646
+      ]
+    ]
+  },
+  "view": {
+    "open": {
+      "x": 500,
+      "z": -1200,
+      "dist": 4500,
+      "az": 25,
+      "tilt": 32
+    },
+    "openPhone": {
+      "x": 0,
+      "z": 600,
+      "dist": 6800,
+      "az": 20,
+      "tilt": 32
+    }
+  },
+  "places": [
+    [
+      "Sydney Harbour & CBD",
+      {
+        "x": 500,
+        "z": -1200,
+        "dist": 4200,
+        "az": 25,
+        "tilt": 32
+      }
+    ],
+    [
+      "Circular Quay & Opera House",
+      {
+        "x": 520,
+        "z": -1350,
+        "dist": 1600,
+        "az": 35,
+        "tilt": 28
+      }
+    ],
+    [
+      "Sydney Airport (YSSY)",
+      {
+        "x": -3100,
+        "z": 8600,
+        "dist": 3800,
+        "az": 15,
+        "tilt": 30
+      }
+    ],
+    [
+      "Parramatta CBD & Powerhouse",
+      {
+        "x": -18867,
+        "z": -5963,
+        "dist": 1050,
+        "az": 20,
+        "tilt": 30
+      }
+    ],
+    [
+      "Parramatta Wharf & Charles St Weir",
+      {
+        "x": -18150,
+        "z": -5850,
+        "dist": 1200,
+        "az": 290,
+        "tilt": 28
+      }
+    ],
+    [
+      "Parramatta Park & Old Govt House",
+      {
+        "x": -20100,
+        "z": -6300,
+        "dist": 1800,
+        "az": 45,
+        "tilt": 32
+      }
+    ],
+    [
+      "Sydney Olympic Park",
+      {
+        "x": -12400,
+        "z": -3800,
+        "dist": 2800,
+        "az": 15,
+        "tilt": 32
+      }
+    ],
+    [
+      "Whole Sydney (25 km)",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 48000,
+        "az": 0,
+        "tilt": 50
+      }
+    ]
+  ],
+  "text": {
+    "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
+  },
+  "sea": [
+    -34.06,
+    151.05,
+    -33.76,
+    151.35
+  ]
+}
