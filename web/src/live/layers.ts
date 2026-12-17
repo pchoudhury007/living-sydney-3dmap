@@ -41,6 +41,11 @@ export const LAYERS: Layer[] = [
   { id: 'wildlife', name: 'Wildlife sightings', group: 'Nature', on: false, kinds: ['wildlife'], events: ['wildlife'], icon: 'bird', color: '#5f8f4d', far: 12 },
   { id: 'air-sensors', name: 'Weather & environment sensors', group: 'Nature', on: false, kinds: ['sensor'], events: ['water-quality', 'air-quality', 'earthquake'], icon: 'sensor', color: '#5f9a9a', far: 24, notSources: /count/ },
   { id: 'infra', name: 'Internet & radio', group: 'World', on: false, kinds: ['radio', 'satellite', 'place', 'other'], events: ['other'], icon: 'sensor', color: '#7a6fb0', far: 24, sources: /./ },
+
+  { id: 'powerlines', name: 'Power lines & electrical', group: 'Under the city', on: true, kinds: ['place', 'hazard' as any], sources: /^(power-lines-static|endeavour-energy)/, icon: 'bolt', color: '#f59e0b', far: 99 },
+  { id: 'petrol', name: 'Petrol stations', group: 'Streets', on: true, kinds: ['place'], sources: /^petrol-stations-static/, icon: 'dot', color: '#ef4444', far: 99 },
+  { id: 'waternsw', name: 'WaterNSW dams & levels', group: 'Nature', on: true, kinds: ['place', 'gauge'], sources: /^waternsw-live/, icon: 'drop', color: '#38bdf8', far: 99 },
+  { id: 'civic', name: 'Civic & Sydney hubs', group: 'City life', on: false, kinds: ['place', 'venue'], sources: /^(parramatta-civic|sydney-hubs)/, icon: 'venue', color: '#a78bfa', far: 16 },
 ];
 // a city may call a layer by its own name: city.json text.layers, by layer id
 for (const l of LAYERS) { const n = CITY.text?.layers?.[l.id]; if (n) l.name = n; }

@@ -31,7 +31,7 @@ export class World {
   }
   invalidate() { this.dirty = true; }
   private cols = new Map<string, THREE.Color>(); private col(s: string) { let c = this.cols.get(s); if (!c) this.cols.set(s, (c = new THREE.Color(s))); return c; }
-  isLive(ev: CityEvent, t: number) { if (ev.props.state === 'live') return true; if (!ev.start) return false; const end = ev.end && ev.end > ev.start ? ev.end : ev.start + (ev.kind === 'sports' ? 3 : 2.5) * 3600e3; return t > ev.start - 45 * 60e3 && t < end && end - ev.start < 26 * 3600e3; }
+  isLive(ev: CityEvent, t: number) { if (ev.props?.state === 'live') return true; if (!ev.start) return false; const end = ev.end && ev.end > ev.start ? ev.end : ev.start + (ev.kind === 'sports' ? 3 : 2.5) * 3600e3; return t > ev.start - 45 * 60e3 && t < end && end - ev.start < 26 * 3600e3; }
   private rebuild() {
     this.dirty = false; const t = this.time(), old = this.marks; this.marks = new Map(); this.activeVenues.clear(); this.venues.clear(); const P: number[] = [], C: number[] = [];
     const line = (path: any, c: THREE.Color, a: number) => { if (!Array.isArray(path)) return; for (let i = 0; i + 1 < path.length; i++) { const [la, lo] = path[i], [lb, lp] = path[i + 1], x0 = toX(lo), z0 = toZ(la), x1 = toX(lp), z1 = toZ(lb), n = Math.min(12, Math.max(1, Math.ceil(Math.hypot(x1 - x0, z1 - z0) / 60))); for (let k = 0; k < n; k++) for (const f of [k / n, (k + 1) / n]) { const x = x0 + (x1 - x0) * f, z = z0 + (z1 - z0) * f; P.push(x, this.en.city.height(x, z) + 2.5, z); C.push(c.r, c.g, c.b, a); } } };
